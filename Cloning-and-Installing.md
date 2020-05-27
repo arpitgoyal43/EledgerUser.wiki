@@ -1,11 +1,12 @@
 # Clone the project
 
-You can clone directly from github by click on clone in code section or by running a command in git. 
+To use this project, simply clone the project to your local directory. To clone this project, you can :
 
-`# git clone https://github.com/arpitgoyal43/EledgerUser.git`
+1. **Git** on your Command Line Interface or Terminal and clone this repository using the command -
 
-Now You will get the complete EledgerUser Repository cloned to you system. 
-`Note:` This clone is done using git. You can download [Git](https://git-scm.com/downloads) from here.
+    `git clone https://github.com/royforge/eledgerapi.git`
+
+2. From Github.com, Clone or Download the project from GitHub. This is the [Project link](https://github.com/arpitgoyal43/EledgerUser/).
 
 ***
 # Installing Required Softwares

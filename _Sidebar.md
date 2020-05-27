@@ -2,7 +2,7 @@
 [Home](https://github.com/arpitgoyal43/EledgerUser/wiki)
 
 ### Setup
-[Getting Started](https://github.com/arpitgoyal43/EledgerUser/wiki/Cloning-and-Installing)
+[Getting Started](https://github.com/arpitgoyal43/EledgerUser/wiki/Getting-Started)
 
 ### Restful APIs
 [Lender Controller APIs](https://github.com/arpitgoyal43/EledgerUser/wiki/Lender-Controller-APIs)

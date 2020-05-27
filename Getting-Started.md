@@ -28,7 +28,7 @@ To use this project, simply clone the project to your local directory. To clone 
 
 
 # Run the project
-
+* After Complete Database setup you can start from here.
 * Open the Spring Tool Suite IDE. Now right click on the `EledgerUser` project then click on `Run as` and then again click on `Spring Boot App`. Now your spring boot application will start on port 8081.
 
      `URL: http://localhost:8081`

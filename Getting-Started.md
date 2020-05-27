@@ -29,7 +29,7 @@ To use this project, simply clone the project to your local directory. To clone 
 
 # Run the project
 * After Complete Database setup you can start from here.
-* Now import the project you clone from GitHub by cliking on `file `on top left corner and then `Open Project from File System` and then select the project folder `eledgerui`.
+* Now import the project you clone from GitHub by cliking on `file `on top left corner and then `Open Project from File System` and then select the project folder `UserManagement`.
 
     ![Import project image](https://github.com/arpitgoyal43/EledgerUser/blob/mail-signup/wiki-images/import%20project.PNG)
 

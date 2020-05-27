@@ -1,8 +1,8 @@
 # Welcome to the EledgerUser Repository!!
 
 This Repository contains all the user management APIs for lenders and customers. This user management project is used with two different projects(repositories):
-* [Eledger Api](https://github.com/royforge/eledgerapi)
-* [Eledger UI](https://github.com/royforge/eledgerui)
+* [Eledger Api](https://github.com/royforge/eledgerapi) is for Backend.
+* [Eledger UI](https://github.com/royforge/eledgerui) is for Frontend.
 
 All these 3 projects are combined to make a single Project Eledger. So, EledgerUser is an part of these repositories.
 

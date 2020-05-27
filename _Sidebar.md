@@ -2,9 +2,7 @@
 [Home](https://github.com/arpitgoyal43/EledgerUser/wiki)
 
 ### Setup
-[Cloning and Installing](https://github.com/arpitgoyal43/EledgerUser/wiki/Cloning-and-Installing)
-
-[Getting started](https://github.com/arpitgoyal43/EledgerUser/wiki/Getting-started-with-STS)
+[Getting Started](https://github.com/arpitgoyal43/EledgerUser/wiki/Cloning-and-Installing)
 
 ### Restful APIs
 [Lender Controller APIs](https://github.com/arpitgoyal43/EledgerUser/wiki/Lender-Controller-APIs)

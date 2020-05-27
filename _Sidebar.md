@@ -2,7 +2,7 @@
 [Home](https://github.com/arpitgoyal43/EledgerUser/wiki)
 
 ### Setup
-
+[Start Your MariaDB Server](https://github.com/arpitgoyal43/EledgerUser/wiki/Start-Your-MariaDB-server)
 [Getting Started](https://github.com/arpitgoyal43/EledgerUser/wiki/Getting-Started)
 
 ### Restful APIs

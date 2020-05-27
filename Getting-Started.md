@@ -24,7 +24,7 @@ To use this project, simply clone the project to your local directory. To clone 
 
 * Postman is a collaboration platform for API development. Postman's features simplify each step of building an API and streamline collaboration so you can create better APIs—faster. This is an optional tool. Download it from here [Postman](https://www.postman.com/downloads/)
 
-* Java 13 is used. The Java JDK 13 is a development environment for building applications, and components using the Java programming language.Download [Java 13](https://www.oracle.com/java/technologies/javase-jdk13-downloads.html) from here
+* Java 13 is used. The Java JDK 13 is a development environment for building applications, and components using the Java programming language.Download [Java 13](https://www.oracle.com/java/technologies/javase-jdk13-downloads.html) from here. You can [Setup Java 13 Environment Variable](https://www.youtube.com/watch?v=dUqfhoss8MI) from here.
 
 
 # Run the project

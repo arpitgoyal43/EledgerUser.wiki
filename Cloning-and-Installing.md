@@ -9,6 +9,6 @@
 ***
 # Installing Required Softwares
 
-### Spring Tool Suite Tool is used to create the maven project. Download it from here [Spring Tool Suite](http://www.sts-tool.eu/downloads/sts-tool)
+### Spring Tool Suite is an IDE to develop Spring applications. It is an Eclipse-based development environment. It provides a ready-to-use environment to implement, run, deploy, and debug the application. It validates our application and provides quick fixes for the applications. Download it from here [Spring Tool Suite](http://www.sts-tool.eu/downloads/sts-tool)
 
-### Postman is used to run the APIs and check the reponse. This is an optional tool. Download it from here [Postman](https://www.postman.com/downloads/)
+### Postman is a collaboration platform for API development. Postman's features simplify each step of building an API and streamline collaboration so you can create better APIs—faster. This is an optional tool. Download it from here [Postman](https://www.postman.com/downloads/)

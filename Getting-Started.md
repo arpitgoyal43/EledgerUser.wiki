@@ -1,3 +1,13 @@
+# Prerequisites
+
+You are going to need :
+* Knowledge of Java
+* [Building SpringBoot Maven Project ](https://www.javatpoint.com/spring-maven-project)
+* SQL commands
+* [SpringToolSuite](https://spring.io/tools) (Eclipse based IDE used to develop spring applications)
+* MariaDB for Database (We have used the [docker image of MariaDB](https://hub.docker.com/_/mariadb/) for this project.)
+
+
 # Clone the project
 
 To use this project, simply clone the project to your local directory. To clone this project, you can :

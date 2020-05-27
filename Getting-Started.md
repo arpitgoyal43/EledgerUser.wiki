@@ -41,3 +41,5 @@ To use this project, simply clone the project to your local directory. To clone 
      `Swagger UI URL: http://localhost:8081/swagger-ui.html#/`
       
      ![Swagger UI image](https://github.com/arpitgoyal43/EledgerUser/blob/mail-signup/wiki-images/swagger%20user%20management.PNG)
+
+   Now you are ready to use the user management APIs. You can also see all the APIs in detail in [Restful APIs](https://github.com/arpitgoyal43/EledgerUser/wiki) section.

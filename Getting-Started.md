@@ -29,3 +29,5 @@ To use this project, simply clone the project to your local directory. To clone 
 * This Project also contain Swagger UI. Swagger UI allows anyone — be it your development team or your end consumers — to visualize and interact with the API’s resources without having any of the implementation logic in place. It’s automatically generated from your OpenAPI (formerly known as Swagger) Specification, with the visual documentation making it easy for back end implementation and client side consumption.
 
      `Swagger UI URL: http://localhost:8081/swagger-ui.html#/`
+      
+     ![Swagger UI image](https://github.com/arpitgoyal43/EledgerUser/blob/mail-signup/wiki-images/swagger%20user%20management.PNG)

@@ -71,7 +71,7 @@
    }
 
 ***
-* `GET: http://localhost:8081/lender/lenderId/[lenderId}`
+* `GET: http://localhost:8081/lender/lenderId/{lenderId}`
 
    This GET API is used to get the lender using lenderId.
 
@@ -111,7 +111,7 @@
    ]
 
 ***
-* `GET: http://localhost:8081/lender/userId/[userId}`
+* `GET: http://localhost:8081/lender/userId/{userId}`
 
    This GET API is used to get the lender using userId from Database.
 
@@ -132,7 +132,7 @@
    }
 
 ***
-* `GET: http://localhost:8081/lender/validatePhoneOrEmail/[phoneOrEmail}`
+* `GET: http://localhost:8081/lender/validatePhoneOrEmail/{phoneOrEmail}`
 
    This GET API is used to get the lender after validating that the phone no. or email of lender exist in database. If exists then return lender object, otherwise null.
 

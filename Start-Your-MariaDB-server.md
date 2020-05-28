@@ -21,4 +21,4 @@ Now, every time you want to start your database server, run docker command
 
 And your Server is ready to use
 
-**Note:** This details for MariaDB server in project is inside `/src/main/resources/application.properties` and after you clone your project successfully, then you may have to change the port number and the server IPAddress accoring to your MariaDB Server.
+**Note:** This details for MariaDB server in project is inside `/src/main/resources/application.properties` and after you clone your project successfully, then you may have to change the port number and the server IPAddress according to your MariaDB Server.

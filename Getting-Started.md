@@ -46,8 +46,6 @@ To use this project, simply clone the project to your local directory. To clone 
       
      ![Swagger UI image](https://github.com/arpitgoyal43/EledgerUser/blob/mail-signup/wiki-images/swagger%20user%20management.PNG)
 
-   Now you are ready to use the user management APIs. You can also see all the APIs in detail in [Restful APIs](https://github.com/arpitgoyal43/EledgerUser/wiki) section.
-
 # Build Your Project
 * If your Spring boot Application started successfully, then you can build a jar file of your project to use it in docker container and deliver your APIs to the [Eledger UI](https://github.com/royforge/eledgerui). 
 * To start building your project you have to click right on your project and select `Run As` and then click on `Maven clean Install` to build the project.
@@ -58,3 +56,5 @@ To use this project, simply clone the project to your local directory. To clone 
 * Now your .jar file is created successfully inside `target/`.
 
   ![userManagement Jar](https://github.com/arpitgoyal43/EledgerUser/blob/mail-signup/wiki-images/target.PNG)
+
+   Now you are ready to use the user management APIs. You can also see all the APIs in detail in [Restful APIs](https://github.com/arpitgoyal43/EledgerUser/wiki/Lender-Controller-APIs) section.
